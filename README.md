@@ -38,3 +38,4 @@ A marca usada é a assinatura oficial do IFSP campus Jacareí, aplicada conforme
 
 - [Helena Vieira](https://github.com/helenavieiranasc)
 - [Maria Clara Pastor](https://github.com/mariaclarapastorsilva)
+- [Camila Rocha Ribeiro](https://github.com/camilaribeirox)
